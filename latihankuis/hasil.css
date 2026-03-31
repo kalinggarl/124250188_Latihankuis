@@ -1,0 +1,55 @@
+body{
+    background-color: rgb(230, 224, 186);
+}
+.hasil-container{
+    width: 500px;
+    margin: 50px auto;
+    background-color: #e5e2dc;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.notifbox{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #f4c542;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.notifbox img {
+    width: 80px;
+    border-radius: 10px;
+}
+
+.judul{
+    text-align: center;
+    color: rgb(192, 98, 44);
+    margin: 20px 0;
+}
+
+strong{
+    font-weight: bold;
+}
+
+hr {
+    margin: 15px 0;
+}
+
+.total-text{
+    text-align: center;
+    color: rgb(192, 98, 44);
+}
+
+.back{
+    text-align: center;
+}
+
+.back a{
+    background-color: #f4c542;
+    padding: 10px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: black;
+}

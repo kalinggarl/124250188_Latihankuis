@@ -1,0 +1,81 @@
+.homepage{
+    background-color: rgb(230, 224, 186);
+}
+
+.title-form{
+    text-align: center;
+}
+
+
+.container-form {
+    width: 450px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: #e5e2dc;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+}
+
+.container-form h1{
+    color: rgb(192, 98, 44);
+}
+
+input,
+select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1.5px solid rgb(192, 98, 44);
+    border-radius: 8px;
+}
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #f4c542;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+input[type="checkbox"] {
+    display: none;
+}
+
+.box {
+    color: rgb(192, 98, 44);
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1.5px solid rgb(192, 98, 44);
+    border-radius: 8px;
+    margin: 5px 5px 5px 0;
+    cursor: pointer;
+    background-color: #f9f9f9;
+}
+
+.box.vaksin:hover {
+    color: #ea0909;
+}
+
+.box.baju:hover {
+    color: #d60cf5;
+}
+
+.box.snack:hover {
+    color: #1fef80;
+}
+
+.box.kandang:hover {
+    color: #0516d6;
+}
+
+input[type="checkbox"]:checked + .box {
+    background-color: orange;
+    border-color: orange;
+    color: black;
+}
+
+
+
+
+
